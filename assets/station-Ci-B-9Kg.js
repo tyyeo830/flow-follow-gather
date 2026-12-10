@@ -4766,7 +4766,7 @@ void main() {
         <p class="ohIdea">${Zj(Wj)}</p>
         <p class="ohFid">${Zj(Bj)}</p>
         <div class="ohWays">
-          <button class="ohWay go" data-a="tour"><b>▶ Guided tour</b><span>About nine minutes, hands-free: the water, the homes, the streets, what gets built when.</span></button>
+          <button class="ohWay go" data-a="tour"><b>▶ Guided tour</b><span>About seven minutes, hands-free: the water, the homes, the streets, what gets built when.</span></button>
           <button class="ohWay" data-a="explore"><b>✥ Explore on your own</b><span>The controls step by step: walk, fly, the water, day and night.</span></button>
           <button class="ohWay" data-a="neighbors"><b>☺ Meet the neighbors</b><span>Three people who could live here, met on the way from the train.</span></button>
         </div>
