@@ -1,0 +1,1 @@
+{"type":"FeatureCollection","crs":{"type":"name","properties":{"name":"EPSG:26919"}},"features":[{"type":"Feature","id":0,"geometry":{"type":"Point","coordinates":[322762.11,4675357.7]},"properties":{"Name":"Route 128","MBTA_ID":"place-NEC-2173"}}]}

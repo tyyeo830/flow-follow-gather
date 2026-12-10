@@ -1,0 +1,85 @@
+<!doctype html>
+<html data-public data-site lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FLOW · FOLLOW · GATHER</title>
+    <script type="module" crossorigin src="./assets/station-BxYVz1Bi.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/style-CZn5KyOR.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%203%203'%20shape-rendering%3D'crispEdges'%3E%3Crect%20width%3D'1'%20height%3D'3'%20fill%3D'%233d8fd6'%2F%3E%3Crect%20x%3D'1'%20width%3D'1'%20height%3D'3'%20fill%3D'%235aa453'%2F%3E%3Crect%20x%3D'2'%20width%3D'1'%20height%3D'3'%20fill%3D'%23e85d4a'%2F%3E%3C%2Fsvg%3E">
+<script type="application/json" id="pixel-files">{"data/terrain/terrain.json":"data/terrain/terrain.json","data/terrain/dem.f32":"data/terrain/dem.f32","data/buildings.geojson":"data/buildings.geojson","data/parcels.geojson":"data/parcels.geojson","data/aerial.json":"data/aerial.json","data/axo/final.json":"data/axo/final.json","data/axo/tree-moves.json":"data/axo/tree-moves.json","data/axo/existing.json":"data/axo/existing.json","data/terrain/cover.u8":"data/terrain/cover.u8","data/aerial_2025.jpg":"data/aerial_2025.jpg","/api/design/options":"data/design-options.json","data/context/studio_site.geojson":"data/context/studio_site.geojson","data/context/roads.geojson":"data/context/roads.geojson","data/context/rail.geojson":"data/context/rail.geojson","data/context/platforms.geojson":"data/context/platforms.geojson","data/context/station.geojson":"data/context/station.geojson","data/context/entrances.geojson":"data/context/entrances.geojson","data/context/sidewalks.geojson":"data/context/sidewalks.geojson","data/context/trails.geojson":"data/context/trails.geojson","data/context/parking.geojson":"data/context/parking.geojson","data/context/open_space_studio.geojson":"data/context/open_space_studio.geojson","data/context/open_space.geojson":"data/context/open_space.geojson","data/context/wetlands.geojson":"data/context/wetlands.geojson","data/context/water.geojson":"data/context/water.geojson","data/context/streams.geojson":"data/context/streams.geojson","museum/data.json":"museum/data.json","museum/img/agrihood-board.jpg":"museum/img/agrihood-board.jpg","museum/img/concept-1.jpg":"museum/img/concept-1.jpg","museum/img/concept-2.jpg":"museum/img/concept-2.jpg","museum/img/farm-restored.jpg":"museum/img/farm-restored.jpg","museum/img/finale.jpg":"museum/img/finale.jpg","museum/img/ink-axon-station.jpg":"museum/img/ink-axon-station.jpg","museum/img/layers-board.jpg":"museum/img/layers-board.jpg","museum/img/midreview-axon.jpg":"museum/img/midreview-axon.jpg","museum/img/one-bridge-fold.jpg":"museum/img/one-bridge-fold.jpg","museum/img/op04.jpg":"museum/img/op04.jpg","museum/img/pixel-first.jpg":"museum/img/pixel-first.jpg","museum/img/pixel-look.jpg":"museum/img/pixel-look.jpg","museum/img/rhino-axon-ft.jpg":"museum/img/rhino-axon-ft.jpg","museum/img/sketch-zone1.jpg":"museum/img/sketch-zone1.jpg","museum/img/sketch-zone2.jpg":"museum/img/sketch-zone2.jpg","museum/img/sketch-zone3.jpg":"museum/img/sketch-zone3.jpg","museum/img/station-board.jpg":"museum/img/station-board.jpg","museum/img/streets-rhino.jpg":"museum/img/streets-rhino.jpg","museum/img/sz-1200-homes.jpg":"museum/img/sz-1200-homes.jpg","museum/img/t1-terrace-c.jpg":"museum/img/t1-terrace-c.jpg","museum/img/three-fingers.jpg":"museum/img/three-fingers.jpg","museum/img/tool-existing.jpg":"museum/img/tool-existing.jpg","museum/img/tool-phase3.jpg":"museum/img/tool-phase3.jpg","museum/img/typology-sections.jpg":"museum/img/typology-sections.jpg","museum/img/walk-network.jpg":"museum/img/walk-network.jpg","museum/img/walk-phase1.jpg":"museum/img/walk-phase1.jpg","museum/img/water-bands.jpg":"museum/img/water-bands.jpg","museum/img/water-framework.jpg":"museum/img/water-framework.jpg"}</script>
+</head>
+  <body>
+    <div id="view"></div>
+    <div id="labels"></div>
+    <div id="loading"><div id="loadingText">Loading…</div></div>
+
+    <!-- one bar: camera, style, time, section; the mode (design or review) and the presentation on the right -->
+    <div class="ui" id="top">
+      <b id="brand" title="Westwood Station: the final design (team Rhino model) as isometric pixel art, 1 tile = 1 m">WESTWOOD STATION</b>
+      <span class="grp">
+        <button id="bL" title="Turn left (Q)">⟲</button><button id="bR" title="Turn right (E)">⟳</button>
+        <button id="bIn" title="Zoom in (+)">＋</button><button id="bOut" title="Zoom out (−)">－</button>
+        <button id="bWalk" title="Walk at street level (F)">Walk</button><button id="bDrone" title="Fly over the site as a drone: WASD fly, E / Space up, Q down, wheel height, drag to look, Shift fast (Z)">Drone</button>
+      </span>
+      <span class="grp"><select id="zoneSel" title="Go to a zone: in first person, stand in it looking in; from above, fly over it (, and . : previous / next; a controller's LB / RB)"></select></span>
+      <span class="grp"><button id="bStyle" title="Pixel size and lines (P, L, B, O)">STYLE ▾</button></span>
+      <span class="grp seg" title="Time of day (Y)"><button id="bDay" title="Day (Y)">☀</button><button id="bNight" title="Night: lit windows and street lamps (Y)">☾</button></span>
+      <span class="grp" title="Section cut through the model (X on / off, [ / ] move it, ; / ' turn it, C look straight at it, then ↑ / ↓ to see it from a little above)"><button id="bCut" title="Section cut on / off (X)">CUT</button><button id="bCutL" title="Move the cut 25 ft back ([, Shift: 100 ft)">‹</button><button id="bCutR" title="Move the cut 25 ft on (], Shift: 100 ft)">›</button><button id="bCutTL" title="Turn the cut 5° counterclockwise, about the middle of the screen (;, Shift: 15°)">∠↺</button><button id="bCutTR" title="Turn the cut 5° clockwise, about the middle of the screen (', Shift: 15°)">∠↻</button><button id="bSecNotes" title="Section notes on / off (I): a level ruler on any cut; on x 6,730 ft (Main Section A) the zones named above the cut and what the water does in a band below it">NOTES</button><button id="bDims" title="Section dimensions on / off (D): on Main Sections A (x 6,730 ft) and B (x 7,968 ft) the main widths in feet, streets, building wings and courts, measured on the model">DIMS</button><button id="bElems" title="Water elements on the cut on / off (J): on x 6,730 ft (Main Section A) the eleven water elements, numbered from the hill to the meadow; click a number for its card">1·2·3</button><button id="bElemsAll" title="All eleven water element cards on one sheet; save it as a PNG or a Photoshop file">ALL</button><button id="bTxtDn" title="Smaller words on the section: the notes, the level ruler, the dimensions and the water numbers (the PNGs follow)">A−</button><button id="bTxtUp" title="Bigger words on the section: the notes, the level ruler, the dimensions and the water numbers (the PNGs follow)">A+</button><button id="bFace" title="Look straight at the cut, things beyond fading; again: back to the iso view (C)">⟂ Face</button><button id="bTilt" title="See the straight-on section from a little above: 0°, 5°, 10°, 15°, then level again (looking at the cut: ↑ / ↓ or right-drag up and down tilt it freely, up to 15°)">↘</button></span>
+      <span class="grp seg show" title="Show or hide: place names, people, traffic (cars, cyclists, trains), walk rings; the PNGs follow"><button id="bLabels" title="Place names: the design's zones and the green fingers, Route 128 Station, I-95, the river, the avenues and the railways">LABELS</button><button id="bPeople" title="People (illustrative)">PEOPLE</button><button id="bTraffic" title="Moving cars, cyclists and trains (illustrative); parked cars stay">TRAFFIC</button><button id="bRings" title="Walk rings round Route 128 Station: 5, 10 and 15 minutes (1,300 / 2,600 / 3,900 ft), seen from above (0)">RINGS</button></span>
+      <span class="grp seg" id="weather" title="Weather: a storm, a normal day or a dry summer, as the water system holds, carries and lets down the water (8)"><button data-w="rain" title="Rain: a storm; every water body up to its storm level and running faster, roof water into the courts, umbrellas, car lights on">RAIN</button><button data-w="normal" class="on" title="Normal: the design's water level">NORMAL</button><button data-w="dry" title="Dry summer: the water drawn down to thin channels and stone beds, the reservoirs as stepped seats, golden meadows">DRY</button></span>
+      <span class="grp"><button id="bTypo" title="Program by level: the station block in view in four tiers (ground floor, upper podium floors, homes, roof layers), built up and lifted apart; click another station block to show it (M)">TIERS</button><button id="bWater" title="Water from the hill to the meadow: the team's water jobs, zone by zone, flowing the way the graded model falls (→ / ←, Space: auto)">WATER</button><button id="bLayers" title="Layers: the model's layers on nine plates, mobility (streets, transit, walks, bike) beside ecology (topography, water, vegetation, food) with the zones on top, lifted apart; whole site only (U, → / ←, Space: auto)">LAYERS</button></span>
+      <span class="grow"></span>
+      <span class="grp seg mode"><button id="bDesign" class="on" title="Design: build the views and steps of the presentation">DESIGN</button><button id="bReview" title="Review: comments on places for the team and the chat, never in the presentation (R)">REVIEW</button></span>
+      <span class="grp"><button id="bPresent" class="go" title="Presentation mode: the views in order, each with its steps (G). Clicker: → / ← · Esc ends">▶ PRESENT</button></span>
+      <span class="grp"><button id="savePng" title="Save a picture without any panels: this view or the whole site, as on screen or sharper (PNG, or a layered PSD with its PNG)">PNG ▾</button><button id="help" title="Keys and mouse">?</button></span>
+    </div>
+    <div class="ui" id="stylePop" hidden>
+      <div class="lbl">PIXEL</div>
+      <div class="opts" id="optPix"><button data-pix="1">1× fine</button><button data-pix="2">2× classic</button><button data-pix="3">3× chunky</button></div>
+      <div class="lbl">LINE</div>
+      <div class="opts" id="optLw"><button data-lw="0">None</button><button data-lw="1">1</button><button data-lw="2">2</button><button data-lw="3">3</button></div>
+      <div class="opts" id="optLn"><button data-ln="m" title="Lines round building masses (touching buildings as one)">Masses</button><button data-ln="e" title="Lines on every edge">Every edge</button></div>
+    </div>
+    <div class="ui" id="pngPop" hidden>
+      <div class="lbl">1 · WHAT</div>
+      <div class="opts" id="pngArea"><button data-area="view" title="What is on screen now">This view</button><button data-area="site" title="Everything on the map (the whole final model), in this view's turn and tilt">Whole site</button></div>
+      <div class="lbl" title="Pixel: the ground one pixel of the art covers. Redrawn: drawn again in tiles with finer pixels (white ground round the site). Sheet: the largest ISO A sheet the picture fills at 300 dpi">2 · DETAIL <span>size in px · sheet at 300 dpi</span></div>
+      <div id="pngRows"></div>
+      <div class="lbl">3 · FILE</div>
+      <div class="opts" id="pngFile"><button data-file="png" title="One flat picture">PNG</button><button data-file="psd" title="Two files with the same name: a Photoshop file with layers (the picture without lines or labels, the outlines, the labels) and the same picture as a PNG">PSD (layers) + PNG</button></div>
+      <div id="pngInfo"></div>
+      <div class="opts"><button id="pngGo" class="go">SAVE</button></div>
+    </div>
+    <div id="walkHint"><span id="walkKeys">WALK · WASD walk · drag to look · Shift run · Space jump</span> · <button id="bTwoPt" title="Two-point perspective: the camera stays level, verticals stay vertical; drag up or down shifts the frame (T)">2-POINT (T)</button><button id="bSecP" title="Section perspective: back from the cut, looking straight at it, level (C)">SECTION (C)</button><button id="bPhone" title="Phone camera: click to take a picture; people in the frame wave, the one in the middle says who they are (illustrative), (not kept) (K)">PHONE (K)</button> · Esc back<span id="droneCtl"><button id="bDrone2pt" title="Two-point perspective in the air: the camera stays level, verticals stay vertical; drag up or down shifts the frame (T)">2-POINT (T)</button> LENS <button id="bLensOut" title="Wider lens: the next step down (−)">−</button><input id="droneLens" type="range" min="0" max="1000" step="1" title="Lens, as a 35 mm film focal length, 12 to 200 mm (+ / −, Ctrl + wheel or pinch)" /><button id="bLensIn" title="Longer lens: the next step up (+)">+</button><span id="droneLensTxt"></span></span></div>
+
+    <!-- the inspector: what was clicked, and the open view or step -->
+    <div class="ui" id="insp">
+      <div id="info" hidden></div>
+      <div id="inspView"></div>
+      <div id="note">Ground, buildings (programs, heights in true storeys of 3.25 m) and trees: the team's Rhino model on a 1 m grid. Windows, doors, stoops, awnings, roof units, lamps, benches, cars, trains and people: <i>illustrative</i>, placed by rule. Where people gather and what they do follows the model's layers and each zone's program; counts are not modeled. Whole site: past the design, where the model's export kept only the outlines of the base ground, its heights follow the GIS terrain (DEM): a GIS estimate.</div>
+    </div>
+
+    <!-- the filmstrip: the presentation's views in order, each followed by its steps -->
+    <div class="ui" id="strip">
+      <div class="sHead">
+        <b>VIEWS</b><span id="sCount"></span><span class="grow"></span>
+        <button id="sThumbs" title="Make the missing thumbnails: visits each view and step, then comes back">Make thumbnails</button>
+        <button id="sFold" title="Fold the filmstrip (V)">▾</button>
+      </div>
+      <div id="sRow"></div>
+    </div>
+
+    <div class="ui" id="helpBox" hidden>
+      <b>MOUSE</b> Drag: move · Right-drag: rotate (free) · Wheel: zoom (smooth) · Click a building or space: its model layer, Rhino feet and data (Copy ref for the chat) · Double-click: walk there<br />
+      <b>KEYS</b> WASD / arrows: move · Q / E: turn to the next diagonal · + / −: zoom in steps · P: pixel size · L: line width · B: masses or every edge · O: lines off / on · H: hide panels · 0: walk rings round the station (5 / 10 / 15 minutes) · 8: weather (rain, normal, dry summer)<br />
+      Y: day / night · X: section cut on / off · [ / ]: move the cut (Shift: 100 ft) · ; / ': turn the cut 5° about the middle of the screen (Shift: 15°) · I: section notes on / off (a level ruler; on x 6,730 ft the zones above the cut and the water's jobs below it) · C: look straight at the cut, then ↑ / ↓ or right-drag: see it from a little above (up to 15°) · M: program by level (the station block in view, its tiers lifted apart; click another block)<br />
+      <b>VIEWS</b> ＋ View saves what is on screen · ＋ Step adds a change on top of the open view (night, another cut, a camera move) · drag cards to change the order · ● / ○: in the presentation or left out · V: fold the filmstrip<br />
+      <b>PRESENT</b> G: the views in order with their steps (clicker → / ← / Space, Esc ends)<br />
+      <b>REVIEW</b> R: comments on places for the team and the chat (N, then click; say “P3”), never in the presentation or saved images<br />
+      <b>WALK</b> F or double-click: street level (WASD, drag to look, Shift: run, Space: jump, Q / E: turn 45°, T: two-point perspective, C: section perspective at the cut, K: phone camera (click: a picture, people wave; not kept), , and .: previous / next zone (or the ZONE menu), Esc: back) · Touch: one finger moves, two fingers zoom
+      <br /><b>DRONE</b> Z: fly over the site from where you look (WASD fly level, E or Space up, Q down, wheel: height, drag to look, Shift: fast, T: two-point perspective (level camera, verticals stay vertical), + / − or Ctrl + wheel: lens 12–200 mm (35 mm film; the slider on the bar), F: land and walk, Z or Esc: back to the bird's-eye view; a saved view keeps the lens and two-point)
+    </div>
+    <div id="toast" hidden></div>
+  </body>
+</html>

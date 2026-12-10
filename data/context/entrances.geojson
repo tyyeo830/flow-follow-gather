@@ -1,0 +1,1 @@
+{"type":"FeatureCollection","crs":{"type":"name","properties":{"name":"EPSG:26919"}},"features":[{"type":"Feature","id":0,"geometry":{"type":"Point","coordinates":[322715.38,4675374.56]},"properties":{"entrance":"main","osm_id":"7020335251","osm_last_edit":"2025-07-13T13:46:47Z"}}]}
