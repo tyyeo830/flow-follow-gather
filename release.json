@@ -1,7 +1,7 @@
 {
-  "release": "public-r6",
-  "message": "Pro mode: the model as an architecture and urban-design drawing (white massing, thin lines, blue only for water, area schedule, scale bar, north arrow, element IDs); every unit on screen in imperial (ft, sf, ac, mi); walk rings at 1/4, 1/2, 3/4 mi",
-  "date": "2026-12-11T08:58:42.221Z",
-  "source": "f688ea2",
+  "release": "public-r7",
+  "message": "Pro mode: pale colours by use with a Uses key, storey lines on the design's buildings, FAR as a plain figure (no cap), and a PIXEL | PRO toggle in the top bar",
+  "date": "2026-12-11T16:04:29.354Z",
+  "source": "6f1575a",
   "dirty": false
 }
