@@ -1,7 +1,7 @@
 {
-  "release": "public-r5",
-  "message": "Walk always starts at Main Street by the water (the render 08 spot)",
-  "date": "2026-12-11T05:32:24.111Z",
-  "source": "ff149a4",
+  "release": "public-r6",
+  "message": "Pro mode: the model as an architecture and urban-design drawing (white massing, thin lines, blue only for water, area schedule, scale bar, north arrow, element IDs); every unit on screen in imperial (ft, sf, ac, mi); walk rings at 1/4, 1/2, 3/4 mi",
+  "date": "2026-12-11T08:58:42.221Z",
+  "source": "f688ea2",
   "dirty": false
 }
