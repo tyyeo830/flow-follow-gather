@@ -8,4 +8,4 @@ Westwood Station District, a design simulator: a community open house for the la
 - Simulator by Taeyoung Yeo · taeyoung_yeo@gsd.harvard.edu
 - Urban design by Taeyoung Yeo and Leo Yang, Harvard Graduate School of Design studio
 
-This repository holds only the published site (release public-r4). Each release is a tag `public-rN`.
+This repository holds only the published site (release public-r5). Each release is a tag `public-rN`.
