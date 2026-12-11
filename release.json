@@ -1,7 +1,7 @@
 {
-  "release": "public-r7",
-  "message": "Pro mode: pale colours by use with a Uses key, storey lines on the design's buildings, FAR as a plain figure (no cap), and a PIXEL | PRO toggle in the top bar",
-  "date": "2026-12-11T16:04:29.354Z",
-  "source": "6f1575a",
+  "release": "public-r8",
+  "message": "STUDY button: the Nov 19 water study opens on its own over the city, with all its controls; Esc or Back to the city closes it",
+  "date": "2026-12-11T18:07:25.777Z",
+  "source": "ee5f382",
   "dirty": false
 }
