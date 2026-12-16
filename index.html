@@ -4,8 +4,8 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>FLOW · FOLLOW · GATHER</title>
-    <script type="module" crossorigin src="./assets/station-BiS809BD.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/style-B_VV7EVY.css">
+    <script type="module" crossorigin src="./assets/station-BC5eQcyh.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/style-CWHPtEDt.css">
   <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%203%203'%20shape-rendering%3D'crispEdges'%3E%3Crect%20width%3D'1'%20height%3D'3'%20fill%3D'%233d8fd6'%2F%3E%3Crect%20x%3D'1'%20width%3D'1'%20height%3D'3'%20fill%3D'%235aa453'%2F%3E%3Crect%20x%3D'2'%20width%3D'1'%20height%3D'3'%20fill%3D'%23e85d4a'%2F%3E%3C%2Fsvg%3E">
 <script type="application/json" id="pixel-files">{"data/terrain/terrain.json":"data/terrain/terrain.json","data/terrain/dem.f32":"data/terrain/dem.f32","data/buildings.geojson":"data/buildings.geojson","data/parcels.geojson":"data/parcels.geojson","data/aerial.json":"data/aerial.json","data/axo/final.json":"data/axo/final.json","data/axo/tree-moves.json":"data/axo/tree-moves.json","data/axo/existing.json":"data/axo/existing.json","data/terrain/cover.u8":"data/terrain/cover.u8","data/aerial_2025.jpg":"data/aerial_2025.jpg","/api/design/options":"data/design-options.json","data/context/studio_site.geojson":"data/context/studio_site.geojson","data/context/roads.geojson":"data/context/roads.geojson","data/context/rail.geojson":"data/context/rail.geojson","data/context/platforms.geojson":"data/context/platforms.geojson","data/context/station.geojson":"data/context/station.geojson","data/context/entrances.geojson":"data/context/entrances.geojson","data/context/sidewalks.geojson":"data/context/sidewalks.geojson","data/context/trails.geojson":"data/context/trails.geojson","data/context/parking.geojson":"data/context/parking.geojson","data/context/open_space_studio.geojson":"data/context/open_space_studio.geojson","data/context/open_space.geojson":"data/context/open_space.geojson","data/context/wetlands.geojson":"data/context/wetlands.geojson","data/context/water.geojson":"data/context/water.geojson","data/context/streams.geojson":"data/context/streams.geojson","museum/data.json":"museum/data.json","museum/img/agrihood-board.jpg":"museum/img/agrihood-board.jpg","museum/img/concept-1.jpg":"museum/img/concept-1.jpg","museum/img/concept-2.jpg":"museum/img/concept-2.jpg","museum/img/farm-restored.jpg":"museum/img/farm-restored.jpg","museum/img/finale.jpg":"museum/img/finale.jpg","museum/img/ink-axon-station.jpg":"museum/img/ink-axon-station.jpg","museum/img/layers-board.jpg":"museum/img/layers-board.jpg","museum/img/midreview-axon.jpg":"museum/img/midreview-axon.jpg","museum/img/one-bridge-fold.jpg":"museum/img/one-bridge-fold.jpg","museum/img/op04.jpg":"museum/img/op04.jpg","museum/img/pixel-first.jpg":"museum/img/pixel-first.jpg","museum/img/pixel-look.jpg":"museum/img/pixel-look.jpg","museum/img/rhino-axon-ft.jpg":"museum/img/rhino-axon-ft.jpg","museum/img/sketch-zone1.jpg":"museum/img/sketch-zone1.jpg","museum/img/sketch-zone2.jpg":"museum/img/sketch-zone2.jpg","museum/img/sketch-zone3.jpg":"museum/img/sketch-zone3.jpg","museum/img/station-board.jpg":"museum/img/station-board.jpg","museum/img/streets-rhino.jpg":"museum/img/streets-rhino.jpg","museum/img/sz-1200-homes.jpg":"museum/img/sz-1200-homes.jpg","museum/img/t1-terrace-c.jpg":"museum/img/t1-terrace-c.jpg","museum/img/three-fingers.jpg":"museum/img/three-fingers.jpg","museum/img/tool-existing.jpg":"museum/img/tool-existing.jpg","museum/img/tool-phase3.jpg":"museum/img/tool-phase3.jpg","museum/img/typology-sections.jpg":"museum/img/typology-sections.jpg","museum/img/walk-network.jpg":"museum/img/walk-network.jpg","museum/img/walk-phase1.jpg":"museum/img/walk-phase1.jpg","museum/img/water-bands.jpg":"museum/img/water-bands.jpg","museum/img/water-framework.jpg":"museum/img/water-framework.jpg"}</script>
 </head>
@@ -51,7 +51,7 @@
       <div id="pngInfo"></div>
       <div class="opts"><button id="pngGo" class="go">SAVE</button></div>
     </div>
-    <div id="walkHint"><span id="walkKeys">WALK · WASD walk · drag to look · Shift run · Space jump</span> · <button id="bTwoPt" title="Two-point perspective: the camera stays level, verticals stay vertical; drag up or down shifts the frame (T)">2-POINT (T)</button><button id="bSecP" title="Section perspective: back from the cut, looking straight at it, level (C)">SECTION (C)</button><button id="bPhone" title="Phone camera: click to take a picture; people in the frame wave, the one in the middle says who they are (illustrative), (not kept) (K)">PHONE (K)</button> · Esc back<span id="droneCtl"><button id="bDrone2pt" title="Two-point perspective in the air: the camera stays level, verticals stay vertical; drag up or down shifts the frame (T)">2-POINT (T)</button> LENS <button id="bLensOut" title="Wider lens: the next step down (−)">−</button><input id="droneLens" type="range" min="0" max="1000" step="1" title="Lens, as a 35 mm film focal length, 12 to 200 mm (+ / −, Ctrl + wheel or pinch)" /><button id="bLensIn" title="Longer lens: the next step up (+)">+</button><span id="droneLensTxt"></span></span></div>
+    <div id="walkHint"><span id="walkKeys">WALK · WASD walk · drag to look · Shift run · Space jump</span> · <button id="bTwoPt" title="Two-point perspective: the camera stays level, verticals stay vertical; drag up or down shifts the frame (T)">2-POINT (T)</button><button id="bSecP" title="Section perspective: back from the cut, looking straight at it, level (C)">SECTION (C)</button><button id="bPhone" title="Phone camera: click to take a picture; people in the frame wave, the one in the middle says who they are (illustrative), (not kept) (K)">PHONE (K)</button><button id="bSee" title="Near trees see-through: the crowns within 130 ft thinned, so the view is not hidden by them (Shift + T)">TREES (⇧T)</button> · Esc back<span id="droneCtl"><button id="bDrone2pt" title="Two-point perspective in the air: the camera stays level, verticals stay vertical; drag up or down shifts the frame (T)">2-POINT (T)</button></span><span id="lensCtl">LENS <button id="bLensOut" title="Wider lens: the next step down (−)">−</button><input id="droneLens" type="range" min="0" max="1000" step="1" title="Lens, as a 35 mm film focal length, 12 to 200 mm (+ / −, Ctrl + wheel or pinch)" /><button id="bLensIn" title="Longer lens: the next step up (+)">+</button><span id="droneLensTxt"></span></span></div>
 
     <!-- the inspector: what was clicked, and the open view or step -->
     <div class="ui" id="insp">
@@ -71,7 +71,7 @@
     </div>
 
     <div class="ui" id="helpBox" hidden>
-      <b>MOUSE</b> Drag: move · Right-drag: rotate (free) · Wheel: zoom (smooth) · Click a building or space: its model layer, Rhino feet and data (Copy ref for the chat) · Double-click: walk there<br />
+      <b>MOUSE</b> Drag: move · Right-drag: rotate (free) · Wheel: zoom (smooth) · Click a building or space: its model layer, Rhino feet and data (Copy ref for the chat) · Click a block marked ▶ TAKE APART (or its sign): its diagram plays there, Esc: back · Double-click: walk there<br />
       <b>KEYS</b> WASD / arrows: move · Q / E: turn to the next diagonal · + / −: zoom in steps · P: pixel size · L: line width · B: masses or every edge · O: lines off / on · H: hide panels · 0: walk rings round the station (5 / 10 / 15 minutes) · 8: weather (rain, normal, dry summer)<br />
       Y: day / night · X: section cut on / off · [ / ]: move the cut (Shift: 100 ft) · ; / ': turn the cut 5° about the middle of the screen (Shift: 15°) · I: section notes on / off (a level ruler; on x 6,730 ft the zones above the cut and the water's jobs below it) · C: look straight at the cut, then ↑ / ↓ or right-drag: see it from a little above (up to 15°) · M: program by level (the station block in view, its tiers lifted apart; click another block)<br />
       <b>VIEWS</b> ＋ View saves what is on screen · ＋ Step adds a change on top of the open view (night, another cut, a camera move) · drag cards to change the order · ● / ○: in the presentation or left out · V: fold the filmstrip<br />
@@ -80,6 +80,20 @@
       <b>WALK</b> F or double-click: street level (WASD, drag to look, Shift: run, Space: jump, Q / E: turn 45°, T: two-point perspective, C: section perspective at the cut, K: phone camera (click: a picture, people wave; not kept), , and .: previous / next zone (or the ZONE menu), Esc: back) · Touch: one finger moves, two fingers zoom
       <br /><b>DRONE</b> Z: fly over the site from where you look (WASD fly level, E or Space up, Q down, wheel: height, drag to look, Shift: fast, T: two-point perspective (level camera, verticals stay vertical), + / − or Ctrl + wheel: lens 12–200 mm (35 mm film; the slider on the bar), F: land and walk, Z or Esc: back to the bird's-eye view; a saved view keeps the lens and two-point)
     </div>
-    <div id="toast" hidden></div>
+    <div id="toast" hidden></div>
+    <!-- the controls card on the simulation screen of a booklet shot (station.shot('sim'), scripts/booklet-shots.mjs) -->
+    <div class="ui" id="shotCard" hidden>
+      <b>CONTROLS</b>
+      <dl>
+        <dt><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></dt><dd>walk</dd>
+        <dt><kbd>DRAG</kbd></dt><dd>look around</dd>
+        <dt><kbd>SHIFT</kbd><kbd>SPACE</kbd></dt><dd>run · jump</dd>
+        <dt><kbd>K</kbd><kbd>CLICK</kbd></dt><dd>phone out · take a picture</dd>
+        <dt><kbd>F</kbd></dt><dd>walk in at street level</dd>
+        <dt><kbd>Z</kbd></dt><dd>fly the drone</dd>
+        <dt><kbd>Y</kbd></dt><dd>day · night</dd>
+        <dt><kbd>ESC</kbd></dt><dd>back to the bird's-eye view</dd>
+      </dl>
+    </div>
   </body>
 </html>

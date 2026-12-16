@@ -1,7 +1,7 @@
 {
-  "release": "public-r8",
-  "message": "STUDY button: the Nov 19 water study opens on its own over the city, with all its controls; Esc or Back to the city closes it",
-  "date": "2026-12-11T18:07:25.777Z",
-  "source": "ee5f382",
-  "dirty": false
+  "release": "public-r9",
+  "message": "Opens on the main axon (V12); storm lights and rain; Target sign; farm shed seams and attic windows; trees toned down",
+  "date": "2026-12-16T09:04:28.826Z",
+  "source": "d0e8649",
+  "dirty": true
 }
